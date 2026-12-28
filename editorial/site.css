@@ -34,7 +34,7 @@ main>.button,.back{justify-self:start}
 .card img{transition:transform .75s cubic-bezier(.22,.61,.36,1)}
 .card:hover img{transform:scale(1.04)}
 .caption{justify-content:start;gap:16px;padding:var(--tight) 0 var(--divider-gap);border-bottom:1px solid var(--line)}
-.arrow{margin-left:auto;font-size:1.3em;transition:transform .3s}
+.arrow{margin-left:auto;flex:none;transition:transform .3s}
 .card:hover .arrow,.next:hover .arrow{transform:translateX(5px);color:#a3caff}
 footer{border-top:1px solid var(--line);margin-top:var(--divider-gap);padding-block:var(--divider-gap) var(--half);gap:var(--half);font-size:15px;flex-wrap:wrap}
 footer a:hover,.textlink:hover{color:#accfff}
