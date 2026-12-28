@@ -5,11 +5,10 @@
 :root{
   --corner-radius:0.025in;
   --page-gutter:max(5cqi,calc((100cqi - 1296px) / 2));
+  /* Keep extra centering space on wide screens out of vertical gaps. */
   --content-space:min(72px,var(--page-gutter));
   --page-edge-space:min(28px,calc(var(--page-gutter) / 2));
   --grid-gap:clamp(28px,4vw,56px);
-  --section-space:calc(2 * var(--grid-gap));
-  --intro-section-space:calc(var(--content-space) + var(--grid-gap));
   --footer-project-width:240px;
   --ink:rgb(0 0 0 / 75%);
   --type-small:15px;
@@ -20,18 +19,12 @@
 img,button,.buttons a,.email-button,.footer-project-button,.portrait-card,.nameplate{border-radius:var(--corner-radius)}
 
 header,main,footer{padding-inline:var(--page-gutter)}
-main{display:grid;grid-template-columns:minmax(0,1fr);row-gap:var(--section-space);padding-bottom:var(--section-space)}
-main:has(> .contact-page:last-child){padding-bottom:calc(1.5 * var(--grid-gap))}
-main:has(> .about){row-gap:var(--intro-section-space)}
-.home-page main{row-gap:0}
-.home-page main>section+section{margin-top:var(--section-space)}
-.home-page main>.hero+section{margin-top:var(--intro-section-space)}
-.project-page main{padding-inline:0;padding-bottom:0;row-gap:0}
-.project-page .project-intro{margin-bottom:var(--grid-gap)}
+main{display:grid;grid-template-columns:minmax(0,1fr);row-gap:var(--content-space);padding-bottom:var(--content-space)}
+.project-page main{padding-inline:0}
 .project-spot .project-intro{gap:calc(var(--grid-gap) / 2)}
-.project-page .back{padding-block:var(--content-space)}
 .project-page .project-intro,.project-page .boards,.project-page .back{padding-inline:var(--page-gutter)}
-.hero,.about,.projects,footer{gap:var(--grid-gap)}
+.hero,.about,.projects{gap:var(--content-space)}
+footer{column-gap:var(--grid-gap)}
 footer{row-gap:calc(var(--grid-gap) / 2)}
 @media(max-width:760px){
   :root{--page-gutter:6cqi;--grid-gap:28px}
@@ -134,12 +127,11 @@ footer{grid-template-columns:176px max-content minmax(1px,1fr) var(--footer-proj
 
 .contact-page .contact-panel h1::before{content:"";position:absolute;inset:0;z-index:-1;background:#f0f0f0;box-shadow:0 0 0 100vmax #f0f0f0;clip-path:inset(0 -100vmax)}
 
-.projects-title{margin-bottom:var(--grid-gap)}
+.projects-title{margin-bottom:var(--content-space)}
 .projects-title::before{content:"";position:absolute;inset:0;z-index:-1;background:#f0f0f0;box-shadow:0 0 0 100vmax #f0f0f0;clip-path:inset(0 -100vmax)}
 
 
 
-.work-page .projects-subtitle{margin:0 0 var(--grid-gap)}
 
 .portrait-card{
   display:flex;
@@ -164,13 +156,13 @@ footer{grid-template-columns:176px max-content minmax(1px,1fr) var(--footer-proj
 .about-details{
   display:grid;
   grid-template-columns:minmax(0,2fr) 1px minmax(0,3fr);
-  column-gap:calc(2 * var(--grid-gap));
+  column-gap:var(--content-space);
 }
 .about-details::before{content:"";grid-column:2;grid-row:1;background:#bcbcbc}
 @media(max-width:760px){
-  .about-details{grid-template-columns:1fr;gap:var(--grid-gap)}
+  .about-details{grid-template-columns:1fr;gap:var(--content-space)}
   .about-details::before{display:none}
-  .about-details>div+div{border-top:1px solid #bcbcbc;padding-top:var(--grid-gap)}
+  .about-details>div+div{border-top:1px solid #bcbcbc;padding-top:var(--content-space)}
 }
 
 /* About page typography follows the project introduction hierarchy. */
@@ -205,10 +197,10 @@ main > .contact-page:first-child .contact-panel h1::before{
   box-shadow:0 0 0 100vmax var(--top-stripe-color);
 }
 
-.project-slides {
+.project-page .boards {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--page-gutter);
+  gap: var(--content-space);
 }
 
 /* Keep the portfolio readable on large landscape displays. */
