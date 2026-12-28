@@ -35,14 +35,14 @@ main>.button,.back{justify-self:start}
 .card:hover img{transform:scale(1.04)}
 .caption{justify-content:start;gap:16px;padding:var(--tight) 0 var(--divider-gap);border-bottom:1px solid var(--line)}
 .arrow{margin-left:auto;flex:none;transition:transform .3s}
-.card:hover .arrow,.next:hover .arrow{transform:translateX(5px);color:#a3caff}
+.caption:hover .arrow,.next:hover .arrow{transform:translateX(5px);color:#a3caff}
 footer{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;border-top:1px solid var(--line);margin-top:var(--divider-gap);padding-block:var(--divider-gap) var(--half);gap:var(--half);font-size:15px;}
 footer a:hover,.textlink:hover{color:#accfff}
 .case .intro p{max-width:65ch;margin-top:var(--tight)}
 .case .button{margin-top:var(--half)}
 .project-slides{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap)}
 .project-slides img{border-radius:2.4px}
-.copy{display:grid;grid-template-columns:1fr 1.25fr;gap:var(--gap);align-items:start}
+.copy{align-items:start}
 .paper{background:white;padding:3%;border-radius:2.4px}
 .detail{overflow:hidden}
 .detail img{margin-top:-4.5%}
@@ -54,7 +54,7 @@ figure a{display:block}
 .next{padding-top:var(--gap);border-top:1px solid var(--line)}
 .portrait{background:#404040;padding-top:6%;display:flex;justify-content:center;align-items:end}
 .portrait img{width:80%;height:auto;aspect-ratio:1/1.04;object-position:top}
-.bio p{margin-top:var(--tight)}
+.bio p{max-width:none;margin-top:var(--tight)}
 @media(prefers-reduced-motion:no-preference){
  @supports(animation-timeline:view()){
   figure,.copy{animation:enter linear both;animation-timeline:view();animation-range:entry 0% entry 18%}
@@ -64,8 +64,8 @@ figure a{display:block}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover img{transform:none}}
 @media(max-width:800px){
  .row,.next{align-items:flex-start;flex-direction:column;gap:var(--half)}
- .grid,.copy{grid-template-columns:1fr}
- .grid,.copy{gap:var(--half)}
+ .grid{grid-template-columns:1fr}
+ .grid{gap:var(--half)}
  .caption{gap:10px}
 
  .portrait{max-width:430px;width:100%}
@@ -87,11 +87,12 @@ h3,.intro>p,strong{font-weight:500}
 strong{color:#fff}
 h3{margin:var(--tight) 0 0;font-size:18px;color:var(--muted)}
 .home .intro>p{max-width:46ch;margin-top:var(--tight)}
-.home,.bio{display:grid;grid-template-columns:min(30%,350px) 1fr;align-items:center;gap:var(--gap)}
-@media(max-width:680px){.home,.bio{grid-template-columns:1fr}.portrait{max-width:320px}}
+.home,.bio,.copy{display:grid;grid-template-columns:min(30%,350px) minmax(0,1fr);gap:var(--gap)}
+.home,.bio{align-items:center}
+@media(max-width:680px){.home,.bio,.copy{grid-template-columns:1fr}.copy{gap:var(--half)}.portrait{max-width:320px}}
 .nameplate{flex:none}
 .projects-title+.grid{margin-top:var(--half)}
-.button,.buttons a{text-transform:uppercase;font-size:15px;overflow-wrap:anywhere}
+.button,.buttons a{text-transform:none;font-size:15px;overflow-wrap:anywhere}
 .buttons{display:flex;flex-wrap:wrap;gap:var(--tight);margin-top:var(--half)}
 .buttons a{font-size:18px}
 .buttons .email-button{text-transform:none}
@@ -154,6 +155,8 @@ main{flex:1}
 .experience{display:grid;gap:clamp(28px,3vw,48px)}
 .experience h3{margin:0;color:inherit;font-weight:600;letter-spacing:.03em}
 .job-meta{font-size:15px;margin:4px 0 var(--tight)}
-.profile-list{max-width:50ch;margin:0;padding-left:1.25em;color:var(--muted)}
+.profile-list{max-width:50ch;margin:0;padding-left:0;color:var(--muted)}
+.profile-list li{display:flex;gap:.55em;align-items:baseline}
+.profile-list li::before{content:"";flex:none;width:.36em;height:.36em;border-radius:50%;background:currentColor;transform:translateY(-.12em)}
 .profile-list li+li{margin-top:8px}
 .home .button,.bio .button{margin-top:var(--tight);text-transform:none}
