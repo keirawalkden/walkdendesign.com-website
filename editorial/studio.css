@@ -1,0 +1,133 @@
+.frame.portrait{padding:0;align-self:start;aspect-ratio:103/116}
+.frame.portrait img{width:100%;height:100%;object-fit:cover;object-position:53% center;transform:scale(1.205);transform-origin:50% 52%}
+.studio{border-top:1px solid var(--line);padding-top:var(--half)}
+.studio h2{text-transform:uppercase;letter-spacing:.025em}
+.craft h1,.craft h2{text-transform:none;letter-spacing:0}
+.studio .frame img,.craft .following img{object-position:center}
+.studio .frame .planter,.craft .following .planter{object-position:50% 78%}
+.collection .highlights .grid .metal-cover,.craft .following .metal-cover{position:relative;aspect-ratio:2/3}
+.note-photo{display:block;overflow:hidden;position:relative;container-type:inline-size;aspect-ratio:2/3;border-radius:3px}
+.note-photo img{position:absolute;width:100%;height:auto;filter:brightness(1.05) contrast(1.08);transform-origin:50% 0}
+.note-photo .cabinet{transform-origin:46.6% 0;left:3.4%;transform:perspective(1000cqw) rotateX(-49deg) scale(1.36,2.28)}
+.note-photo .joinery{transform-origin:43.5% 5%;left:6.5%;top:-4.5%;transform:perspective(800cqw) rotateX(-46deg) scale(1.51,2.31)}
+@media(min-width:801px){
+ .collection .studio .grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .studio .card{grid-column:span 3}
+ .highlights .card:has(.metal-cover){grid-column:span 2}
+ .studio .show-note{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center;column-gap:var(--half);margin-top:var(--half);border-top:1px solid var(--line);padding-top:var(--gap)}
+}
+.show-copy{display:grid;gap:14px}
+.show-note{display:flex;flex-direction:column;justify-content:center;gap:14px}
+.show-note h3,.craft h2{margin:0;font-size:clamp(21px,2vw,32px);line-height:1.25}
+.show-note p,.craft p{font-size:clamp(16px,1.35vw,21px)}
+.craft h1{font-size:clamp(35px,5vw,82px);letter-spacing:-.04em;margin:14px 0 24px}
+.craft small,.show-note small{color:var(--sky)}
+.craft .chapter{align-items:center;grid-template-columns:1fr 1fr}
+.craft .chapter p+p,.craft h2+p{margin-top:16px}
+.craft img,.show-note img{border-radius:3px}
+.craft .pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--half);align-items:center}
+.craft .pair img{height:100%;object-fit:cover;min-height:0}
+.craft .paper{background:#eee;padding:5%;max-width:510px;justify-self:center}
+.craft .row{font-size:15px}
+.craft .row a:hover,.experience a,.vero-link{color:var(--sky)}
+@media(max-width:800px){.craft .chapter{grid-template-columns:1fr}.craft .chapter>img:first-child{order:2}.show-note{margin-top:22px}}
+.section-links{display:flex;flex-wrap:wrap;gap:8px clamp(16px,3vw,42px);font-size:clamp(13px,1.25vw,18px)}
+.section-links a{color:var(--sky);display:inline-flex;align-items:center;gap:6px;padding-block:6px}
+.section-links a:hover,.section-links a:focus-visible{color:white}
+.section-links + #product{margin-top:var(--half)}
+#studio{scroll-margin-top:var(--half)}
+/* Frame the full display while keeping the original image intact. */
+.show-crop{overflow:hidden;aspect-ratio:105/71;width:100%;border-radius:3px}
+.show-crop img.show{width:109.09%;max-width:none;translate:-8.333% -13.4%;border-radius:0}
+
+/* Home highlights and full Work index */
+.meet small,.internship-card small{display:block;color:var(--sky);font-size:14px;margin-bottom:10px}
+.collection .meet small+h2{margin-top:0}
+.highlights .all-work{display:inline-flex;align-items:center;gap:10px;margin-top:var(--half);padding:10px 0;color:var(--sky)}
+.all-work:hover{color:white}
+#showcase,#experience{scroll-margin-top:var(--half)}
+.internship-card{display:grid;grid-template-columns:min(24%,300px) 1fr;align-items:center;gap:var(--gap)}
+.internship-card .caption{padding:0;border:0}
+.internship-card p{margin:8px 0;font-size:clamp(15px,1.3vw,20px)}
+.internship-card .frame{aspect-ratio:1}
+.internship-card .note-photo{aspect-ratio:1}
+@media(max-width:800px){
+ .highlights .card{display:grid;grid-template-columns:32% 1fr;gap:var(--half);align-items:center}
+ .highlights .caption{padding:0}
+ .internship-card{grid-template-columns:32% 1fr;gap:var(--half)}
+}
+.collection .vero-feature{grid-template-columns:1fr 1.2fr}
+.vero-feature .frame,.internship-card .frame{aspect-ratio:201/141}
+.vero-story figcaption,.vero-story .vero-credit{color:var(--muted);font-size:14px;line-height:1.5;max-width:none}
+.vero-story figcaption{margin-top:10px}
+.vero-story .chapter:first-child h2{font-size:clamp(17px,1.4vw,24px);font-weight:500}
+.notebook-pair,.shop-gallery{display:grid;grid-template-columns:1fr 1fr;gap:var(--tight)}
+.shop-gallery{grid-template-columns:1fr 1.75fr;grid-template-rows:1fr 1fr;gap:var(--half)}
+.shop-gallery figure:first-child{grid-row:span 2}
+.shop-gallery figure{display:flex;flex-direction:column;min-height:0}
+.shop-gallery img{height:0;flex:1;object-fit:cover}
+.shop-gallery figure:first-child img{height:auto;aspect-ratio:3/4}
+@media(max-width:800px){
+ .collection .vero-feature,.shop-gallery{grid-template-columns:1fr}
+ .shop-gallery{grid-template-rows:auto}
+ .shop-gallery img{height:auto;flex:none}
+}
+.highlights .frame img.planter{scale:1.29;transform-origin:31% 72%}
+.highlights .frame img.tree{scale:1.08;transform-origin:50% 62%}
+
+.vero-feature > div{align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}
+.vero-feature > div > small{margin:0 0 22px;line-height:1.15}
+.vero-feature > div > .vero-link{margin-top:22px;line-height:1.2}
+@media(min-width:801px){
+ .collection .vero-feature small+h2{margin-top:auto}
+ .vero-feature p{margin-bottom:auto}
+ .vero-feature > .card{align-self:stretch}
+ .vero-feature .frame{width:100%;height:100%}
+}
+/* Work gallery: preserve the full silhouettes inside square covers. */
+.studio:not(.highlights) .metal-cover:has(.tree){--cover:url(../assets/studio/tree.webp)}
+.studio:not(.highlights) .metal-cover:has(.pendant){--cover:url(../assets/studio/pendant.webp)}
+.studio:not(.highlights) .metal-cover:has(.tree,.pendant)::before{
+ content:"";position:absolute;inset:0 50% 0 0;background:var(--cover) left center/650% 100% no-repeat;filter:blur(7px);scale:1.04
+}
+.studio:not(.highlights) .metal-cover:has(.tree,.pendant)::after{content:"";position:absolute;inset:0 0 0 50%;background:var(--cover) right center/650% 100% no-repeat;filter:blur(7px);scale:1.04}
+.studio:not(.highlights) .metal-cover :is(.tree,.pendant){
+ z-index:1;
+ position:relative;object-fit:contain;mask-image:linear-gradient(90deg,transparent 17%,black 24% 76%,transparent 83%)
+}
+
+@media(min-width:801px){
+ .vero-story h1{font-size:min(3.95vw,66px)}
+ .vero-story .shop-gallery{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto}
+ .vero-story .shop-gallery figure{grid-row:auto;animation:none}
+ .vero-story .shop-gallery figure img{height:auto;flex:none;aspect-ratio:1;object-fit:cover}
+}
+
+/* Frame only the full project photographs, leaving gallery covers intact. */
+.studio-detail .chapter > img{height:auto;object-fit:cover}
+.planter-hero{aspect-ratio:3/4;overflow:hidden;border-radius:3px;position:relative}
+.planter-hero img.planter{position:absolute;width:134%;max-width:none;left:-9.6%;top:-23%}
+.studio-detail .chapter > .lid{aspect-ratio:1.12;object-position:50% 69%}
+.studio-detail .chapter > .set{aspect-ratio: .95;object-position:50% 100%}
+.studio-detail .chapter > .torch{height:auto;aspect-ratio:1;object-fit:cover}
+.wrist-detail{position:relative;overflow:hidden;aspect-ratio:1;border-radius:3px;transform:rotate(270deg)}
+.wrist-detail img.wrist{position:absolute;width:178%;max-width:none;left:-38%;top:-78%}
+@media(max-width:800px){.wrist-detail{order:2}}
+
+.vero-story .chapter.fabrication{grid-template-columns:1fr}
+.vero-story .fabrication p{max-width:75ch}
+
+.planter-stages{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--half)}
+.planter-stages>div{position:relative;overflow:hidden;aspect-ratio:1;border-radius:3px}
+.planter-stages img{position:absolute;max-width:none;height:auto}
+.planter-stages img[src$="planter-form.jpg"]{width:106%;left:0;bottom:0}
+.planter-stages img[src$="planter-windows.jpg"]{width:118%;left:0;top:-22%}
+.planter-stages img[src$="planter-clay.jpg"]{width:113%;left:-12%;top:-23%}
+.glaze-tile{container-type:inline-size;position:relative;overflow:hidden;aspect-ratio:1;border-radius:3px}
+/* Project the photographed tile corners onto the square frame. */
+.craft .glaze-tile img{
+ position:absolute;inset:0;width:100%;height:auto;transform-origin:0 0;
+ transform:perspective(100cqw)
+  matrix3d(1.8515,-.024517,.004744,0, .109947,2.030001,-.206947,0, 0,0,1,0, 0,0,0,1)
+  translate(-24.86979%,-27.734375%);
+}
