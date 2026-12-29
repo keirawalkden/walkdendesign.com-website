@@ -27,6 +27,7 @@
  .highlights .card:has(.metal-cover){grid-column:span 2}
  .studio .show-note{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center;column-gap:var(--half);margin-top:var(--half);border-top:1px solid var(--line);padding-top:var(--gap)}
 }
+.studio .frame:has(.tea){background:#dddcd9}
 .show-copy{display:grid;gap:14px}
 .show-note{display:flex;flex-direction:column;justify-content:center;gap:14px}
 .show-note h3,.craft h2{margin:0;font-size:clamp(21px,2vw,32px);line-height:1.25}
@@ -120,6 +121,8 @@
 .planter-hero{aspect-ratio:3/4;overflow:hidden;border-radius:3px;position:relative}
 .planter-hero img.planter{position:absolute;width:134%;max-width:none;left:-9.6%;top:-23%}
 .studio-detail .chapter > .lid{aspect-ratio:1.12;object-position:50% 69%}
+.tea-hero{position:relative;aspect-ratio:3/2;overflow:hidden;border-radius:3px}
+.tea-hero img.tea{position:absolute;width:133.85%;max-width:none;height:auto;left:-17.9%;top:-31.6%}
 .studio-detail .chapter > .set{aspect-ratio: .95;object-position:50% 100%}
 .studio-detail .chapter > .torch{height:auto;aspect-ratio:1;object-fit:cover}
 .wrist-detail{position:relative;overflow:hidden;aspect-ratio:1;border-radius:3px;transform:rotate(270deg)}
