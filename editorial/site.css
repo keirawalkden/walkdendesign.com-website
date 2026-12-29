@@ -30,7 +30,9 @@ main>.button,.back{justify-self:start}
 .grid,.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 .frame{overflow:hidden;border-radius:2.4px;background:#414141}
 .frame img{height:100%;object-fit:cover}
-.grid .frame{aspect-ratio:1}
+.grid .frame{aspect-ratio:1;position:relative}
+/* Keep the original framing where possible and show more of the room on wide cards. */
+.grid .frame .spot-room{position:absolute;left:31%;top:46%;translate:-51% -34%;width:clamp(147%,1180px,236%);height:auto}
 .card img{transition:transform .75s cubic-bezier(.22,.61,.36,1)}
 .card:hover img{transform:scale(1.04)}
 .caption{justify-content:start;gap:16px;padding:var(--tight) 0 var(--divider-gap);border-bottom:1px solid var(--line)}
