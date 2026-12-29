@@ -6,17 +6,6 @@
 .studio .frame img,.craft .following img{object-position:center}
 .studio .frame .planter,.craft .following .planter{object-position:50% 78%}
 .collection .highlights .grid .metal-cover,.craft .following .metal-cover{position:relative;aspect-ratio:2/3}
-/* Keep the original bracelet in focus over a blurred wood-tone backdrop. */
-.metal-cover:has(.bracelet){background:#f9b966}
-.metal-cover:has(.bracelet)::before{
- content:"";position:absolute;inset:-25%;
- background:url(../assets/studio/bracelet.webp) center/cover;
- rotate:90deg;filter:blur(28px);opacity:.24
-}
-.metal-cover .bracelet{
- position:absolute;left:-25%;top:0;width:150%;height:100%;rotate:90deg;object-fit:contain;
- mask-image:linear-gradient(transparent 31.4%,#000 37% 62%,transparent 68.6%)
-}
 .note-photo{display:block;overflow:hidden;position:relative;container-type:inline-size;aspect-ratio:2/3;border-radius:3px}
 .note-photo img{position:absolute;width:100%;height:auto;filter:brightness(1.05) contrast(1.08);transform-origin:50% 0}
 .note-photo .cabinet{transform-origin:46.6% 0;left:3.4%;transform:perspective(1000cqw) rotateX(-49deg) scale(1.36,2.28)}
@@ -27,7 +16,6 @@
  .highlights .card:has(.metal-cover){grid-column:span 2}
  .studio .show-note{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center;column-gap:var(--half);margin-top:var(--half);border-top:1px solid var(--line);padding-top:var(--gap)}
 }
-.studio .frame:has(.tea){background:#dddcd9}
 .show-copy{display:grid;gap:14px}
 .show-note{display:flex;flex-direction:column;justify-content:center;gap:14px}
 .show-note h3,.craft h2{margin:0;font-size:clamp(21px,2vw,32px);line-height:1.25}
@@ -97,7 +85,6 @@
  .vero-feature .frame{width:100%;height:100%}
 }
 /* Work gallery: preserve the full silhouettes inside square covers. */
-.studio:not(.highlights) .metal-cover .bracelet{width:100%;left:0}
 .studio:not(.highlights) .metal-cover:has(.tree){--cover:url(../assets/studio/tree.webp)}
 .studio:not(.highlights) .metal-cover:has(.pendant){--cover:url(../assets/studio/pendant.webp)}
 .studio:not(.highlights) .metal-cover:has(.tree,.pendant)::before{
@@ -121,8 +108,6 @@
 .planter-hero{aspect-ratio:3/4;overflow:hidden;border-radius:3px;position:relative}
 .planter-hero img.planter{position:absolute;width:134%;max-width:none;left:-9.6%;top:-23%}
 .studio-detail .chapter > .lid{aspect-ratio:1.12;object-position:50% 69%}
-.tea-hero{position:relative;aspect-ratio:3/2;overflow:hidden;border-radius:3px}
-.tea-hero img.tea{position:absolute;width:133.85%;max-width:none;height:auto;left:-17.9%;top:-31.6%}
 .studio-detail .chapter > .set{aspect-ratio: .95;object-position:50% 100%}
 .studio-detail .chapter > .torch{height:auto;aspect-ratio:1;object-fit:cover}
 .wrist-detail{position:relative;overflow:hidden;aspect-ratio:1;border-radius:3px;transform:rotate(270deg)}

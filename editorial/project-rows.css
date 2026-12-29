@@ -13,12 +13,12 @@
 
 .row-controls[hidden]{display:none}
 .up-next{border-top:1px solid var(--line);padding-top:var(--half)}
-.up-next .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--half);margin-top:var(--half)}
+.up-next .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--half);margin-top:var(--half)}
 .up-next .frame.metal-cover{aspect-ratio:2/3}
 .up-next img.planter{scale:1.29;transform-origin:31% 72%;object-position:50% 78%}
 .up-next img.tree{scale:1.08;transform-origin:50% 62%}
 .up-next .card{display:grid;justify-items:center;align-content:start;gap:12px}
-.up-next .frame{width:100%}
+.up-next .frame{width:min(100%,220px)}
 .up-next .caption{padding:0;gap:6px;text-align:center;justify-content:center}
 .up-next .name{font-size:clamp(15px,1.2vw,18px);font-weight:500}
 @media(max-width:800px){
