@@ -149,7 +149,8 @@ main{flex:1}
 
 .home + .projects-title,
 .bio ~ .copy,
-.vero-story > .chapter ~ .chapter {
+.vero-story > .chapter ~ .chapter,
+.section-lines > .chapter ~ :is(.chapter, .bracelet) {
   border-top: 1px solid var(--line);
   margin-top: var(--divider-gap);
   padding-top: var(--divider-gap);
