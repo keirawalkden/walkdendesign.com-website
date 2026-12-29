@@ -54,7 +54,7 @@ figure a{display:block}
 .sequence{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
 .sequence img{aspect-ratio:4/5;object-fit:cover}
 .next{padding-top:var(--gap);border-top:1px solid var(--line)}
-.portrait{background:#404040;padding-top:6%;display:flex;justify-content:center;align-items:end}
+.portrait{background:#e6e6e6;padding-top:6%;display:flex;justify-content:center;align-items:end}
 .portrait img{width:80%;height:auto;aspect-ratio:1/1.04;object-position:top}
 .bio p{max-width:none;margin-top:var(--tight)}
 @media(prefers-reduced-motion:no-preference){
@@ -85,7 +85,7 @@ main h1,main h2{text-transform:uppercase;letter-spacing:.025em}
 .home h1{text-transform:none;letter-spacing:normal}
 nav a{font-weight:600;letter-spacing:.03em}
 .nameplate p,.footer-identity p{font-size:15px;margin-top:8px}
-h3,.intro>p,strong{font-weight:500}
+.lead>div:last-child p,h3,.intro>p,strong{font-weight:500}
 strong{color:#fff}
 h3{margin:var(--tight) 0 0;font-size:18px;color:var(--muted)}
 .home .intro>p{max-width:46ch;margin-top:var(--tight)}
@@ -130,7 +130,7 @@ main{flex:1}
 @media(max-width:420px){
   footer .mark{width:min(100%,140px)}
   .footer-identity h2{font-size:20px}
-  .footer-identity h3{font-size:16px}
+  .lead>div:last-child p,.footer-identity h3{font-size:16px}
 }
 
 .brand {
@@ -162,3 +162,62 @@ main{flex:1}
 .profile-list li::before{content:"";flex:none;width:.36em;height:.36em;border-radius:50%;background:currentColor;transform:translateY(-.12em)}
 .profile-list li+li{margin-top:8px}
 .home .button,.bio .button{margin-top:var(--tight);text-transform:none}
+
+:root{--sky:#a5c7f4}
+.collection h1{font-size:clamp(42px,6.1vw,112px);letter-spacing:-.045em;text-transform:none}
+.lead{display:grid;grid-template-columns:1fr;gap:20px}
+.lead>div:last-child p{max-width:none}
+.chapter,.meet{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:var(--gap)}
+.lead>div:first-child p{margin-top:12px;font-size:clamp(14px,1.25vw,21px)}
+.meet p,.chapter p{font-size:clamp(16px,1.42vw,23px);line-height:1.55}
+.lead .button,.meet .button{margin-top:18px}
+.up:hover,.following:hover,.card:hover .arrow{color:var(--sky)}
+#product{scroll-margin-top:var(--half)}
+#product{margin-top:var(--gap);border-top:1px solid var(--line);padding-top:var(--half)}
+.collection h2{margin-bottom:var(--half);font-size:clamp(22px,2vw,34px)}
+.collection .grid{gap:var(--half)}
+.collection .grid .frame{aspect-ratio:1}
+
+.collection .name,.following{font-size:clamp(16px,1.5vw,25px);font-weight:500}
+.meet,.following{border-top:1px solid var(--line);padding-top:var(--gap)}
+.meet{grid-template-columns:minmax(180px,24%) 1fr}
+.meet .portrait{aspect-ratio:1;width:100%}
+.meet p{max-width:58ch}
+.meet h2{margin-bottom:18px}
+.up{justify-self:end;font-size:15px;color:var(--muted)}
+main:has(.back){grid-template-columns:1fr auto}
+.case>*{grid-column:1/-1}
+.case .back,.case .up{grid-row:4;align-self:center;grid-column:1;font-size:15px}
+.case .up{grid-column:2}
+.following{display:flex;align-items:center;gap:var(--half)}
+.following small{display:block;color:var(--sky);font-size:14px;margin-bottom:6px}
+/* Half the desktop hero width, one quarter of the mobile hero width. */
+.following .frame{position:relative;flex:none;width:calc((100% - var(--half))/4);aspect-ratio:1}
+.following .spot-room{position:absolute;left:31%;top:46%;translate:-51% -34%;width:clamp(147%,590px,236%);height:auto}
+.chapter h2{text-transform:none;letter-spacing:0}
+.chapter{grid-template-columns:1fr 1.25fr}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+@supports(animation-timeline:view()){
+.project-slides picture{animation:enter linear both;animation-timeline:view();animation-range:entry 0% entry 15%}
+}}
+
+@media(max-width:800px){
+.following .frame{width:25%}
+.following .spot-room{width:clamp(147%,295px,236%)}
+.lead,.chapter{grid-template-columns:1fr;gap:20px}
+.collection .grid,.studies{grid-template-columns:1fr;gap:var(--gap)}
+.collection h1{font-size:clamp(38px,10vw,68px)}
+.lead>div:first-child p{margin-top:6px}
+.meet{grid-template-columns:30% 1fr;align-items:start}
+
+}
+@media(max-width:550px){
+.collection{padding-top:38px}
+.meet{grid-template-columns:1fr}
+.meet .portrait{max-width:200px}
+
+
+.following{font-size:14px}
+.meet,.following{margin-top:40px;padding-top:40px}
+}
