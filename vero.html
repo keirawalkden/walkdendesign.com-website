@@ -4,15 +4,41 @@
 <title>VERO Design + Build | Keira Walkden</title>
 <link rel="stylesheet" href="editorial/site.css?v=sky38">
 <link rel="stylesheet" href="editorial/studio.css?v=36">
+<style>
+/* The storage photograph is embedded sideways in the presentation. */
+.vero-story .rack-photo {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  border-radius: 4px;
+  container-type: inline-size;
+}
+.vero-story .shop-gallery figure .rack-photo img {
+  width: 133.333cqw;
+  max-width: none;
+  height: 100cqw;
+  transform: rotate(90deg);
+  object-fit: cover;
+  grid-area: 1/1;
+}
+.vero-story .rack-photo { grid-template: 100% / 100%; }
+@media (min-width: 801px) {
+  .vero-story .shop-gallery figure img, .vero-story .rack-photo { aspect-ratio: 4/3; }
+  .vero-story .shop-gallery figure .rack-photo img { width: 75cqw; }
+}
+.vero-story .chapter > figure > img[src$=".jpg"] { filter: url(#vero-detail); }
+</style>
 </head><body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="brand"><a class="mark" href="index.html" aria-label="Keira Walkden home"><img src="assets/keira-walkden-logo.webp" alt="" width="252" height="144"></a><a href="index.html" aria-label="Keira Walkden home">Keira Walkden</a></div><nav aria-label="Main"><a href="index.html">Home</a><a href="work.html">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="vero-detail" color-interpolation-filters="sRGB"><feConvolveMatrix order="3" kernelMatrix="0 -1 0 -1 12 -1 0 -1 0" divisor="8" preserveAlpha="true"/></filter></defs></svg>
 <main id="main" class="craft vero-story">
 <section class="chapter">
 <div><small>Chicago, IL | Summer 2026</small><h1>VERO Design + Build</h1>
 <h2>Project Management &amp; Estimating Intern</h2>
 <p>My interest in <strong>manufacturing</strong> and understanding how things are made led me to VERO, a <strong>design + build</strong> firm specializing in <strong>custom millwork</strong> and <strong>ornamental metals</strong>. Working under the <strong>Millwork Project Manager</strong> and <strong>Lead Estimator</strong>, I supported the early stages of projects through <strong>estimating</strong>, <strong>material research</strong>, <strong>procurement</strong>, and <strong>sample submittals</strong>.</p></div>
-<figure><img src="assets/studio/vero-arches.webp" alt="VERO’s arched retail displays alongside the architectural drawing"><figcaption>OKAY Cannabis, Wheeling | Drawing and finished displays by VERO Design + Build</figcaption></figure>
+<figure><img src="assets/studio/vero-arches.jpg" alt="VERO’s arched retail displays alongside the architectural drawing"><figcaption>OKAY Cannabis, Wheeling | Drawing and finished displays by VERO Design + Build</figcaption></figure>
 </section>
 <section class="chapter">
 <div class="notebook-pair"><span class="note-photo"><img class="cabinet" src="assets/studio/vero-cabinet.webp" alt="Notebook sketch of cabinetry with hardware and material quantities" loading="lazy"></span><span class="note-photo"><img class="joinery" src="assets/studio/vero-joinery.webp" alt="Handwritten notes on mortise and tenon joints, grain and CNC work" loading="lazy"></span></div>
@@ -23,20 +49,20 @@
 <section class="chapter fabrication">
 <div><h2>From Drawings to Fabrication</h2>
 <p>My favorite part of the internship was spending time in the <strong>shop</strong> with the <strong>carpenters</strong> and <strong>metalworkers</strong> who brought the drawings I had studied to life. Seeing their work firsthand gave me a deeper appreciation for the <strong>craftsmanship</strong> behind each piece.</p>
-<p>I was particularly interested in <strong>CNC programming</strong> and found myself thinking about the <strong>engineering decisions</strong> behind each <strong>toolpath</strong>, many of which I had never considered before.</p></div>
+<p>I was particularly interested in <strong>CNC programming</strong> and found myself thinking about the <strong>engineering decisions</strong> behind each <strong>toolpath</strong>, many of which I had never considered before. I explored how different <strong>joinery methods</strong> influence the assembly, appearance, and functionality of millwork.</p></div>
 </section>
 <div class="shop-gallery">
-<figure><img src="assets/studio/vero-shop.webp" alt="Lumber racks beneath the skylights in VERO’s shop"><figcaption>Material storage</figcaption></figure>
-<figure><img src="assets/studio/vero-cnc.webp" alt="CNC router with sheet material on the cutting bed"><figcaption>CNC machining</figcaption></figure>
-<figure><img src="assets/studio/vero-millwork.webp" alt="Curved millwork under construction on the shop floor"><figcaption>Millwork assembly</figcaption></figure>
+<figure><span class="rack-photo"><img src="assets/studio/vero-shop.png" alt="Lumber racks beneath the skylights in VERO’s shop"></span><figcaption>Material storage</figcaption></figure>
+<figure><img src="assets/studio/vero-cnc.png" alt="CNC router with sheet material on the cutting bed"><figcaption>CNC machining</figcaption></figure>
+<figure><img src="assets/studio/vero-millwork.png" alt="Curved millwork under construction on the shop floor"><figcaption>Millwork assembly</figcaption></figure>
 </div>
 <section class="chapter">
 <div><h2>What I’m Taking With Me</h2>
 <p>This internship reinforced my interest in <strong>hands-on product development</strong> and pursuing a career closely involved in <strong>prototyping</strong>, <strong>fabrication</strong>, and <strong>production</strong>. I’ll bring a greater understanding of <strong>materials</strong>, <strong>cost</strong>, and <strong>assembly</strong> into my future design decisions.</p>
 </div>
-<figure><img src="assets/studio/vero-eaves.webp" alt="Wood bar, shelving and paneled ceiling at Eaves"><figcaption>Eaves | Millwork by VERO Design + Build | Interior design by Siren Betty Design</figcaption></figure>
+<figure><img src="assets/studio/vero-eaves.jpg" alt="Wood bar, shelving and paneled ceiling at Eaves"><figcaption>Eaves | Millwork by VERO Design + Build | Interior design by Siren Betty Design</figcaption></figure>
 </section>
-<p class="vero-credit">Photography and project imagery via VERO Design + Build. OKAY Cannabis and Eaves are featured as examples of the firm’s portfolio, separate from my internship assignments.</p>
+<p class="vero-credit">Project imagery sourced from VERO Design + Build’s Instagram. OKAY Cannabis and Eaves are featured as examples of the firm’s portfolio and were separate from my internship assignments.</p>
 <div class="row"><a href="work.html"><span class="direction left" aria-hidden="true">↑</span> All Projects</a><a href="#top">Back to top ↑</a></div></main>
 <footer><a class="mark" href="index.html" aria-label="Keira Walkden home"><img src="assets/keira-walkden-logo-large.webp" alt="" width="630" height="360"></a><div class="footer-identity"><h2>Keira Walkden</h2><p>Industrial Design Student | CCS Detroit, MI</p><h3>Designing with purpose and curiosity.</h3></div>
 <div class="footer-links"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kwalkden%40ccsdetroit.edu" target="_blank" rel="noopener noreferrer">Email</a>
