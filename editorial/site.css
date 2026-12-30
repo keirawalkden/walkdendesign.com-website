@@ -238,3 +238,22 @@ html{scroll-behavior:smooth}
 .product-cover img.moka-pack,.grid .product-cover img.spot-room{position:absolute;height:auto;max-width:none;translate:none}
 .product-cover img.moka-pack{width:200%;left:-6%;top:-55%}
 .grid .product-cover img.spot-room{width:270%;left:-87%;top:-25%}
+
+.about-page p{max-width:none}
+.about-page :is(.bio p,.copy>p,.experience article>p:last-of-type){text-align:justify;hyphens:auto}
+
+/* Shared portfolio type scale */
+:root{
+  --page-title:clamp(32px,3.75vw,64px);
+  --section-title:clamp(21px,2vw,32px);
+  --body-copy:clamp(16px,1.35vw,20px);
+  --project-label:clamp(16px,1.4vw,21px);
+  --caption-size:14px;
+  --link-size:15px;
+}
+#main h1{font-size:var(--page-title);line-height:1.12}
+#main h2{font-size:var(--section-title);line-height:1.25}
+#main :is(p,.profile-list,h3){font-size:var(--body-copy);line-height:1.55}
+#main :is(small,figcaption,.job-meta,.vero-credit){font-size:var(--caption-size);line-height:1.5}
+#main :is(.name,.lead>div:first-child p){font-size:var(--project-label)}
+#main :is(.button,.buttons a,.section-links,.up-next .name,.row,.up,.all-work,.experience a){font-size:var(--link-size)}
