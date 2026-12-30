@@ -35,3 +35,6 @@
 .up-next .frame img.pendant{scale:1.09}
 .up-next .frame img.bracelet{scale:1.035}
 .up-next .frame img.tea{scale:1.65;transform-origin:50% 52%}
+.up-next .card{min-width:0;grid-template-columns:minmax(0,1fr)}
+.up-next .caption{max-width:calc(100% - 16px);min-width:0}
+.up-next .name{white-space:normal;text-wrap:balance}

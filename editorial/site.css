@@ -233,3 +233,8 @@ html{scroll-behavior:smooth}
 .direction.right{rotate:90deg}
 .direction.down{rotate:180deg}
 .arrow.direction,.all-work .direction,a[href="vero.html"] .direction.out{font-size:20px}
+
+.collection .grid .frame.product-cover{aspect-ratio:4/5}
+.product-cover img.moka-pack,.grid .product-cover img.spot-room{position:absolute;height:auto;max-width:none;translate:none}
+.product-cover img.moka-pack{width:232%;left:-15%;top:-73%}
+.grid .product-cover img.spot-room{width:270%;left:-87%;top:-25%}

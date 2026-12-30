@@ -134,3 +134,8 @@
   matrix3d(1.8515,-.024517,.004744,0, .109947,2.030001,-.206947,0, 0,0,1,0, 0,0,0,1)
   translate(-24.86979%,-27.734375%);
 }
+.collection .studio .studio-pair .card{grid-column:span 3}
+.collection .studio .studio-pair .metal-cover{aspect-ratio:4/5}
+@media(max-width:800px){
+ .collection .studio .studio-pair .card{grid-column:auto}
+}
