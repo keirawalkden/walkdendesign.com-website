@@ -30,7 +30,7 @@
 }
 
 /* Focus the portrait cards on the products in the lifestyle photos. */
-.up-next .frame img[src*="home-mokago"]{object-position:0 50%;scale:1.65;transform-origin:32% 98%}
+.up-next .frame img[src*="home-mokago"]{position:absolute;width:232%;max-width:none;height:auto;left:-15%;top:-52%}
 .up-next .frame img[src*="home-spot"]{scale:2.8;transform-origin:66% 26%}
 .up-next .frame img.pendant{scale:1.09}
 .up-next .frame img.bracelet{scale:1.035}
