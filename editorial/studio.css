@@ -44,7 +44,7 @@
 /* Home highlights and full Work index */
 .meet small,.internship-card small{display:block;color:var(--sky);font-size:14px;margin-bottom:10px}
 .collection .meet small+h2{margin-top:0}
-.highlights .all-work{display:inline-flex;align-items:center;gap:10px;margin-top:var(--half);padding:10px 0;color:var(--sky)}
+.meet .all-work,.highlights .all-work,.collection > :where(#product) .all-work{display:inline-flex;align-items:center;gap:10px;margin-top:var(--half);padding:10px 0;color:var(--sky)}
 .all-work:hover{color:white}
 #showcase,#experience{scroll-margin-top:var(--half)}
 .internship-card{display:grid;grid-template-columns:min(24%,300px) 1fr;align-items:center;gap:var(--gap)}

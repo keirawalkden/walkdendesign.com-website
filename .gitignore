@@ -1,5 +1,7 @@
-# HUB is temporarily offline. Keep the working files local.
-/hub-shopstool.html
+# Keep unused HUB exports local.
 /assets/HUB_*
 /assets/home-hub*.webp
 /assets/work-hub*.webp
+
+!/assets/HUB_KeiraWalkden.pdf
+!/assets/home-hub.webp
